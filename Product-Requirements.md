@@ -1,7 +1,12 @@
 # Screens
-1. Welcoming
+## User
+1. Welcoming (e.g. test rules)
 1. Questionnaire
 1. Results & Form
+
+## Administrator
+1. Welcoming (action selection)
+1. Question Form
 
 [QAX Camp 5.0 Figma Wireframing](https://www.figma.com/file/i2YF7PIXW41iSMNUgX8BL4/CAMP-5.0?node-id=0%3A1)
 
