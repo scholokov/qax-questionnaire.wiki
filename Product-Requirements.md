@@ -4,7 +4,6 @@
 1. Results & Form
 [QAX Camp 5.0 Figma Wireframing](https://www.figma.com/file/i2YF7PIXW41iSMNUgX8BL4/CAMP-5.0?node-id=0%3A1)
 
-
 # Databases
 1. Lead database
 1. Questions database
