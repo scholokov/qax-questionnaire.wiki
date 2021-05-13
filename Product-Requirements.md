@@ -13,7 +13,6 @@
 Database fields:
 
 **User data from the Form**
-
 * Name
 * Mobile phone number
 * Email
