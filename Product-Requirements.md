@@ -11,11 +11,14 @@
 
 ## Lead database
 Database fields:
+
 **User data from the Form**
+
 * Name
 * Mobile phone number
 * Email
 * Comment
+
 **Technical data**
 * Назва браузеру
 * Версія браузеру
