@@ -11,13 +11,18 @@
 
 ## Lead database
 Database fields:
-
-> Назва браузеру, 
-> Версія браузеру
-> Розмір екрану
-> Локація (Країна/Місто)
-> Час
-> Дата
+**User data from the Form**
+* Name
+* Mobile phone number
+* Email
+* Comment
+**Technical data**
+* Назва браузеру
+* Версія браузеру
+* Розмір екрану
+* Локація (Країна/Місто)
+* Час
+* Дата
 
 ## Questions database
 Database fields:
