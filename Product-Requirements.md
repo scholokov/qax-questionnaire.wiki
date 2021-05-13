@@ -6,7 +6,8 @@
 
 ## Administrator
 1. Welcoming (action selection)
-1. Question Form
+1. Add a new question Form
+1. Edit/Delete a question Form
 
 [QAX Camp 5.0 Figma Wireframing](https://www.figma.com/file/i2YF7PIXW41iSMNUgX8BL4/CAMP-5.0?node-id=0%3A1)
 
@@ -48,8 +49,13 @@ Database fields:
 
 
 # Future functionalities (Ideally)
+## User
 1. Multiple correct answers par question
 1. Questions with images, schemes, sliders, etc.
 1. Different weight of questions
 1. Advancement line (how big is the amount of questions left)
 1. Log in into User Cabinet
+## Admin Question Forms
+1. Filter feature by a selected parameter
+1. Smart question search (system searches the typed text within the all fields of all questions regardless of the register)
+1. Bulk edit feature
