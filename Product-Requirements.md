@@ -30,7 +30,6 @@ Telegram channel for leads
 
 Welcoming
 
-
 For future:
 Multiple current answers
 Different weight of questions
