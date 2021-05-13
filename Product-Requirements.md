@@ -11,10 +11,13 @@
 
 ## Lead database
 Database fields:
-1. Speciality (e.g. QA)
-1. Question ID
-1. Question Text
-1. Question Weight
+
+> Назва браузеру, 
+> Версія браузеру
+> Розмір екрану
+> Локація (Країна/Місто)
+> Час
+> Дата
 
 ## Questions database
 Database fields:
@@ -24,13 +27,11 @@ Database fields:
 1. Question Weight
 
 # Useful links
-Telegram channel for leads
+* Telegram channel for leads
+* [QAX Camp 5.0 Figma Wireframing](https://www.figma.com/file/i2YF7PIXW41iSMNUgX8BL4/CAMP-5.0?node-id=0%3A1)
 
-[QAX Camp 5.0 Figma Wireframing](https://www.figma.com/file/i2YF7PIXW41iSMNUgX8BL4/CAMP-5.0?node-id=0%3A1)
 
-
-Welcoming
-
-For future:
-Multiple current answers
-Different weight of questions
+# Future functionalities (Ideally)
+1. Multiple current answers
+1. Different weight of questions
+1. User cabinets
