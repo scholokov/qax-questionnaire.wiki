@@ -41,4 +41,4 @@ Database fields:
 # Future functionalities (Ideally)
 1. Multiple correct answers par question
 1. Different weight of questions
-1. User cabinets
+1. Log in into User Cabinet
