@@ -30,7 +30,11 @@ Database fields:
 Database fields:
 1. Speciality (e.g. QA)
 1. Question ID
+1. Question labels (e.g. Manual, Automation, Risk, e.g.)
+1. Question type (e.g. Multiple choice Questions; manual answer entry, etc)
 1. Question Text
+1. Answer options (if comprised by the question type)
+1. Correct answer value
 1. Question Weight
 
 # Useful links
@@ -40,6 +44,7 @@ Database fields:
 
 # Future functionalities (Ideally)
 1. Multiple correct answers par question
+1. Questions with images, schemes, sliders, etc.
 1. Different weight of questions
 1. Advancement line (how big is the amount of questions left)
 1. Log in into User Cabinet
