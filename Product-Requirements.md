@@ -55,7 +55,7 @@ Database fields:
 1. Different weight of questions
 1. Advancement line (how big is the amount of questions left)
 1. Log in into User Cabinet
-1. If multiple questions available for a selected topic AND a test size (e.g. 15 questions) is selected, then load random questions from the bank of questions related to for the topic selected
+1. If multiple questions available for a selected topic AND a test size (e.g. 15 questions) is selected, then load random questions from the bank of questions related to the topic selected
 ## Administrate Questions
 1. Add new questions
 1. Edit / delete existing questions
