@@ -39,7 +39,7 @@ Database fields:
 ### Log in into User Cabinet
 ### Random selection of questions
 If multiple questions available for a selected topic AND a test size (e.g. 15 questions) is selected, then load random questions from the bank of questions related to the topic selected
-## Administrate Questions
+## Administrate the Questions
 ### Add new questions
 ### Edit / delete existing questions
 ### Link questions (labels)
