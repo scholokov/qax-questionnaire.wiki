@@ -12,25 +12,7 @@
 [QAX Camp 5.0 Figma Wireframing](https://www.figma.com/file/i2YF7PIXW41iSMNUgX8BL4/CAMP-5.0?node-id=0%3A1)
 
 # Databases
-1. Lead database
 1. Questions database
-
-## Lead database
-Database fields:
-
-**User data from the Form**
-* Name
-* Mobile phone number
-* Email
-* Comment
-
-**Technical data**
-* Назва браузеру
-* Версія браузеру
-* Розмір екрану
-* Локація (Країна/Місто)
-* Час
-* Дата
 
 ## Questions database
 Database fields:
@@ -49,17 +31,34 @@ Database fields:
 
 
 # Future functionalities (Ideally)
-## Pass test
-1. Multiple correct answers par question
-1. Questions with images, schemes, sliders, etc.
-1. Different weight of questions
-1. Advancement line (how big is the amount of questions left)
-1. Log in into User Cabinet
-1. If multiple questions available for a selected topic AND a test size (e.g. 15 questions) is selected, then load random questions from the bank of questions related to the topic selected
+## Pass the test
+### Multiple correct answers par question
+### Questions with images, schemes, sliders, etc.
+### Different weight of questions
+### Advancement line (how big is the amount of questions left)
+### Log in into User Cabinet
+### Random selection of questions
+If multiple questions available for a selected topic AND a test size (e.g. 15 questions) is selected, then load random questions from the bank of questions related to the topic selected
 ## Administrate Questions
-1. Add new questions
-1. Edit / delete existing questions
-1. Link questions (labels)
-1. Filter questions by a selected parameter
-1. Smart question search (system searches the typed text within the all fields of all questions regardless of the register)
-1. Bulk edit feature
+### Add new questions
+### Edit / delete existing questions
+### Link questions (labels)
+### Filter questions by a selected parameter
+### Smart question search (system searches the typed text within the all fields of all questions regardless of the register)
+### Bulk edit feature
+## Lead database
+Database fields:
+
+**User data from the Form**
+* Name
+* Mobile phone number
+* Email
+* Comment
+
+**Technical data**
+* Назва браузеру
+* Версія браузеру
+* Розмір екрану
+* Локація (Країна/Місто)
+* Час
+* Дата
