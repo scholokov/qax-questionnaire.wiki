@@ -6,7 +6,9 @@
 Indication of questions already answered (see [QAX Camp 5.0 Figma Wireframing](https://www.figma.com/file/i2YF7PIXW41iSMNUgX8BL4/CAMP-5.0?node-id=0%3A1)
 ### Results
 
-Show the ratio "correct score / Total score possible"
+1. Show the ratio "correct score / Total score possible"
+1. Ask email
+1. Store user test results by email
 
 ### Warning
 
@@ -19,12 +21,16 @@ Show number of questions not answered
 **Buttons:**
 1. Delete questions
 1. Add new question
-1. Modify the questions
+1. Modify question
 
 **Features:**
 
+1. Add new questions
+1. Edit / delete existing questions
+1. n Labels / question
+1. Filter questions by a selected parameter
 
-Buttons in from of each question
+Buttons in front of each question
 
 ### Add a new question Form
 ### Edit/Delete a question Form
@@ -66,20 +72,17 @@ Database fields:
 # Future functionalities (Ideally)
 ## User (Pass the test)
 ### Ability to pass ONLY unanswered questions if the time has left after passing through the FINAL question
-### Multiple correct answers par question
+### Multiple correct answers per question
 ### Questions with sliders, etc.
 ### Advancement line (how big is the amount of questions left)
 ### Log in into User Cabinet
 ### Random selection of questions
 If multiple questions available for a selected topic AND a test size (e.g. 15 questions) is selected, then load random questions from the bank of questions related to the topic selected
 ## Administrate the Questions
-### Add new questions
-### Edit / delete existing questions
-### Link questions (labels)
-### Filter questions by a selected parameter
 ### Smart question search (system searches the typed text within the all fields of all questions regardless of the register)
 ### Bulk edit feature
 ## Lead database
+
 Database fields:
 
 **User data from the Form**
