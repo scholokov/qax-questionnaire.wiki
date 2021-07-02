@@ -1,7 +1,10 @@
-# Methodes (Hardest one - Top, easiest one - Bottom)
+# Training
+## Methodes (Hardest one - Top, easiest one - Bottom)
 1. https://docs.github.com/en/github/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables
 1. https://www.tablesgenerator.com/markdown_tables
 1. https://thisdavej.com/copy-table-in-excel-and-paste-as-a-markdown-table/
+
+## Test
 
 | Feature Name | Requirements | Back-End | Design | Front-End |
 | --- | ---| --- | --- | --- |
