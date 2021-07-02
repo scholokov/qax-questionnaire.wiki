@@ -2,13 +2,13 @@
 ## Pass the test
 | Feature | Requirement | Back-End | Design | Front-End | Testing |
 |-|-|-|-|-|-|
+| Choose a specific test or the one randomly (fully, or based on some criteria) created |  |  |  |  |  |
 | Possibility to answer the question |  |  |  |  |  |
 | Possibility to SKIP answering the question |  |  |  |  |  |
 | Possibility to pass ONLY unanswered questions if still some time has left to finish the test |  |  |  |  |  |
 | See the ratio "Correct score / Total score possible" |  |  |  |  |  |
-| Show an advancement line (how big is the amount of questions left) |  |  |  |  |  |
+| See an advancement line (how big is the amount of questions left) |  |  |  |  |  |
 | Store user test results in relation to user email |  |  |  |  |  |
-| Random selection of questions at the stage of passing a test |  |  |  |  |  |
 | Show correct answer explications when the test is passed |  |  |  |  |  |
 
 ## Administrate the questions
