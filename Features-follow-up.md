@@ -1,10 +1,3 @@
-- [https://github.com/scholokov/qax-questionnaire/wiki/Features-follow-up#pass-the-test](#https---githubcom-scholokov-qax-questionnaire-wiki-features-follow-up-pass-the-test)
-  * [And a table of contents](#and-a-table-of-contents)
-  * [On the right](#on-the-right)
-
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
-
 # Features follow up
 ## Pass the test
 | Feature | Requirement | Back-End | Design | Front-End | Testing |
