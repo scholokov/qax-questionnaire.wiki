@@ -9,6 +9,8 @@
 | Possibility to pass ONLY unanswered questions if still some time has left to finish the test |  |  |  |  | 
 | See the ratio "Correct score / Total score possible" at the end of the test |  |  |  |  | 
 | See an advancement line (how huge is the amount of questions left) |  |  |  |  | 
+| Advancement line to show the question order number (e.g. 1..15) |  |  |  |  | 
+| Manually jump from one question to another using the advancement line |  |  |  |  | 
 | Store user test results in relation to user email |  |  |  |  | 
 | Show correct answers when the test is passed |  |  |  |  | 
 
